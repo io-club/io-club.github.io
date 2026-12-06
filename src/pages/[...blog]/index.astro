@@ -96,7 +96,7 @@ const breadcrumbs = [
     <meta name="giscus:backlink" content={String(url)} />
   </Fragment>
   <Breadcrumbs bar hideCurrent items={breadcrumbs} />
-  <SinglePost post={{ ...post, image: image }} url={url}>
+  <SinglePost post={{ ...post, image: image }}>
     {post.Content && <post.Content />}
   </SinglePost>
   <Comments postId={post.id} />

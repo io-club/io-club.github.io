@@ -52,6 +52,11 @@ export const getPermalink = (slug = '', type = 'page'): string => {
     return slug;
   }
 
+  // Only normalize the pathname. Query strings and fragments are not paths.
+  const suffixIndex = slug.search(/[?#]/);
+  const suffix = suffixIndex < 0 ? '' : slug.slice(suffixIndex);
+  if (suffixIndex >= 0) slug = slug.slice(0, suffixIndex);
+
   switch (type) {
     case 'home':
       permalink = getHomePermalink();
@@ -83,7 +88,7 @@ export const getPermalink = (slug = '', type = 'page'): string => {
       break;
   }
 
-  return definitivePermalink(permalink);
+  return definitivePermalink(permalink) + suffix;
 };
 
 /** */

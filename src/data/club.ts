@@ -6,6 +6,7 @@ export const club = {
   motto: '探索 · 实践，从 0 到 ∞',
   qqGroup: '163194527',
   github: 'https://github.com/io-club',
+  repository: 'https://github.com/io-club/io-club.github.io',
 };
 
 export const directions = [

@@ -2,6 +2,11 @@
   width: min(1240px, calc(100% - 48px));
   margin-inline: auto;
 }
+
+/* Keep anchor destinations clear of the sticky navigation. */
+[id] {
+  scroll-margin-top: 100px;
+}
 .club-eyebrow {
   font-size: 0.72rem;
   line-height: 1.6;
@@ -243,9 +248,6 @@
 }
 .club-direction:nth-child(odd) {
   transform: rotate(-1deg);
-}
-.club-direction:hover {
-  transform: translateY(-5px);
 }
 .club-note-blue {
   background: #dcebf4;
