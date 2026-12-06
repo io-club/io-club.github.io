@@ -26,4 +26,6 @@ import { UI } from 'astrowind:config';
   }
 
   applyTheme(resolveTheme());
+
+  document.addEventListener('astro:after-swap', () => applyTheme(resolveTheme()));
 </script>

@@ -12,6 +12,8 @@ import SiteVerification from '~/components/common/SiteVerification.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import Intersect from '~/components/common/Intersect.astro';
 
+import { ClientRouter } from 'astro:transitions';
+
 import type { MetaData as MetaDataType } from '~/types';
 
 export interface Props {
@@ -32,6 +34,8 @@ const { language, textDirection } = I18N;
     <Metadata {...metadata} />
     <SiteVerification />
     <Analytics />
+
+    <ClientRouter fallback="swap" />
 
     <!-- Extra head content from pages: structured data, rel=prev/next, … -->
     <slot name="head" />

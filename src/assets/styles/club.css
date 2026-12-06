@@ -232,6 +232,9 @@
   transition: transform 0.2s;
   box-shadow: 3px 5px 0 #122f530a;
 }
+.club-direction:hover {
+  transform: translateY(-5px);
+}
 .club-direction::before {
   content: '';
   position: absolute;
