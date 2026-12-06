@@ -5,7 +5,6 @@ export const headerData = {
     { text: '首页', href: getPermalink('/') },
     { text: '关于我们', href: getPermalink('/about') },
     { text: '文章与动态', href: getBlogPermalink() },
-    { text: 'GitHub', href: 'https://github.com/io-club/io-club.github.io' },
   ],
   actions: [
     { text: '加入 IO 社', href: getPermalink('/#join'), icon: 'tabler:arrow-up-right', variant: 'primary' as const },
